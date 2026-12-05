@@ -1,0 +1,8 @@
+{
+  "name": "Remix TMUA 真题分类索引库 但是加入 ESAT 和 唯寻",
+  "description": "整理收录 UAT-UK 官网全部 TMUA 历年真题与样卷 PDF（2016–2023 及 Early Specimen 共 360 题），按考纲知识点与推理题型分类，支持一键跳转至官网原题与官方解析 PDF 精确页码。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
